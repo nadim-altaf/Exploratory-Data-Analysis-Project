@@ -29,8 +29,21 @@ Height has the strongest relationship with speed (0.82), followed by G-force (0.
 
 Taller coasters tend to be faster. Median speeds of steel and wooden coasters are almost the same, so type alone says little about speed.
 
-## 7. Limitations
+## 7. Further analysis
+<img src="charts/missing_values.png" alt="Missing values" width="600">
+
+The fastest coaster in the data is Formula Rossa at 149.1 mph, followed by Kingda Ka at 128.0 mph.
+
+<img src="charts/manufacturer_speed.png" alt="Median speed by manufacturer" width="600">
+
+Among manufacturers with at least 20 recorded speeds, Bolliger & Mabillard has the highest median (61 mph) and Vekoma the lowest (47 mph).
+
+<img src="charts/height_speed_trend.png" alt="Height and speed trend" width="500">
+
+The height and speed relationship is based on 146 coasters with both values. It stays strong with Spearman correlation (0.87), so it is not only caused by a few extreme rides.
+
+## 8. Limitations
 Height is missing for about 84% of records and G-force for 67%, so results using them may not represent all coasters. The data is not a complete list of the world's coasters, and correlation does not prove cause.
 
-## 8. Conclusion
+## 9. Conclusion
 Among the measures studied, height is the clearest indicator of speed. More complete height data would make this conclusion stronger.

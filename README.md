@@ -8,6 +8,7 @@ EDA of a roller coaster dataset using Pandas, Matplotlib and Seaborn.
 - 990 coasters analyzed after removing 97 repeated records
 - Height is strongly correlated with speed (0.82)
 - Steel is the most common coaster type
+- Formula Rossa is the fastest coaster in the data (149.1 mph)
 
 Read the full [report](REPORT.md).
 
